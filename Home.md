@@ -1,1 +1,6 @@
-Welcome to the rss-reader wiki!
+# Feed2040 中文 Wiki
+
+Feed2040 是一个自己部署的多用户 RSS 阅读器，带 AI 摘要、每日简报和能操作文章库的阅读助手。
+
+- [安装部署](安装部署)：用 Docker 部署、配置环境变量、本地开发、升级和故障排查。
+- [系统架构](系统架构)：各模块的职责、数据流和数据模型，面向懂 Python 但不熟悉 TypeScript 的开发者。
